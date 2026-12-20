@@ -1,0 +1,6 @@
+Mã,Tên,ĐVT,Nhóm,Tồn đầu,Tồn tối thiểu
+SP001,Sản phẩm A - đen,Bộ,Thành phẩm,20,10
+SP002,Sản phẩm A - be,Bộ,Thành phẩm,15,10
+SP003,Sản phẩm B - đen,Bộ,Thành phẩm,8,5
+NVL001,Cuộn vải đen,Cuộn,Nguyên vật liệu,30,10
+NVL002,Chỉ may,Cuộn,Nguyên vật liệu,50,20
